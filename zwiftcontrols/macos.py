@@ -17,7 +17,7 @@ import Quartz
 logger = logging.getLogger(__name__)
 
 MYWHOOSH_BUNDLE_ID = "com.whoosh.whooshgame"
-_MYWHOOSH_PROCESS_PATTERN = r"MyWhoosh\.app/Contents/(MacOS|UE)/"
+_MYWHOOSH_PROCESS_PATTERN = r"(^|/)MyWhoosh( Indoor Cycling App)?\.app/Contents/(MacOS|UE)/"
 
 # macOS virtual key codes (Carbon kVK_*), ANSI positions.
 KEYCODES: dict[str, int] = {
